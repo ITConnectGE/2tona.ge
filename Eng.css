@@ -1,0 +1,16 @@
+@font-face {
+    font-family: 'FontBold';
+    src: url('font/Roboto-medium.ttf');
+}
+@font-face {
+    font-family: 'FontSemiBold';
+    src: url('font/Roboto-medium.ttf');
+}
+.footerStyle {
+    padding: 1rem;
+    width: 100%;
+    background-color: rgb(49, 49, 49);
+    box-shadow: rgb(0, 0, 0) 0px 0px 15px -5px;
+    /*position: absolute;*/
+    bottom: 0;
+}

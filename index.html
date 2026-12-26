@@ -1,0 +1,134 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="2 Tons">ორიტონა</title>
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css#v25">
+    <link rel="stylesheet" href="Ge.css">
+</head>
+<body>
+    <span id="marker"></span>    <nav class="navbar navbar-expand-lg ">
+        <div class="container-fluid">
+            <div class="langBlock">
+                <div class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle chosenLang" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        <img id="activeLang" class="" src="image/Geo.png" alt="">
+                    </a>
+                    <ul class="dropdown-menu">
+                        <li>
+                            <a href="?lang=ge" id="ge-ka" class="dropdown-item translate">
+                                <img  class="langImg" src="image/Geo.png" alt="">
+                            </a>
+                        </li>
+                        <li>
+                            <a href="?lang=en" id="en-gb" class="dropdown-item translate" >
+                                <img  class="langImg" src="image/uk.png" alt="">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+           
+            <a class="navbar-brand mx-auto" href="#">
+                <img class="logo" src="image/logo.png" alt="" srcset="">
+            </a>
+        </div>
+    </nav>
+    <div class="mainBox" style="min-height: 80vh;">
+        <h1 class="headText" data-en="Choose a service">აირჩიეთ სერვისი</h1>
+        <div class="container-fluid menuBox">
+            <div class="row">
+
+                <div class="col-lg-6 col-md-6 col-sm-12 ">
+                    <button onclick="SavePage ()" class="btn linkBtn">
+                        <img class="buttonImg" src="image/lx.jpg" alt="" srcset="">
+                        <p class="menuText" data-en="Book a table">მაგიდის დაჯავშნა</p>
+                    </button>
+                </div>
+
+                <div class="col-lg-6 col-md-6 col-sm-12 mt-md-0 mt-3">
+                    <button onclick="SavePage2 ()" class="btn linkBtn ">
+                        <img class="buttonImg" src="image/2.jpg" alt="" srcset="">
+                        <p class="menuText" data-en="Menu">მენიუ</p>
+                    </button>
+                </div>          
+            </div>
+        </div>
+    </div>
+    
+
+    <footer class="footerStyle position-relative " style="top: 30px;">
+        <div class="container-fluid footerStyle2">
+            <div class="row">
+                <div class="col-xl-1 col-12 footerCenter">
+                    <img class="logo2 mb-3"style="top: -30px;" src="image/logo.png" alt="" srcset="">
+                </div>
+                <div class="col-xl-10 col-12 text-center" >
+                    <div class="row">
+                        <div class="col-xl-3 col-12 text-white pb-xl-0 pb-3"><a class="footerText text-white" href='tel:0322185253'>032 218 52 53</a></div>
+                        <div class="col-xl-6 col-12 pb-xl-0 pb-3">
+                            <div class="row">
+                                <div class="col-12"><p class="footerText" data-en="10 Tabidze St. (Sololaki) | 2 Vazha-Pshavela Ave. (Saburtalo)">ტაბიძის #10(სოლოლაკი)| ვაჟა-ფშაველას #2 (საბურთალო)</p></div>
+                                <div class="col-12"><p class="footerText" data-en="10 A. Gobronidze St. (Mukhiani) | 35 Viktor Kupradze St. (Varketili)">ა. გობრონიძის #10 (მუხიანი) | ვიქტორ კუპრაძის #35 (ვარკეთილი)</p></div>
+                            </div>
+                        </div>
+                        <div class="col-xl-3 col-12 pb-xl-0 pb-3"><p class="footerText2 text-white border-0" data-en="Every day 11:00-01:00">ყოველ დღე 11:00-01:00</p></div>
+                    </div>
+                </div>
+                <div class="col-xl-1 col-12 position-relative footerCenter">
+                    <div class="socialBox">
+                        <div class="social">
+                            <a class="btn footerLink px-1" href="https://www.facebook.com/2tona">
+                                <img class="socialIcon1" src="image/FBG.png" alt="" srcset="">
+                            </a>
+                        </div>
+                        <div class="social">
+                            <a class="btn footerLink px-1" href="https://www.instagram.com/2tona.2tons/">
+                                <img class="socialIcon1" src="image/ING.png" alt="" srcset="">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+    <script src="bootstrap/jquery.js"></script>
+    <script src="bootstrap/bootstrap.min.js"></script>
+    <script src="index.js"></script>
+    <script>
+        window.addEventListener("load", (event) => {
+            var checkText = document.getElementById('marker').innerHTML;
+            if(checkText == 'ge') {
+                document.querySelector("link[href='Ge.css']").href = "Ge.css";
+               
+            }else {
+                document.querySelector("link[href='Ge.css']").href = "Eng.css";
+            }
+        });
+    </script>
+<script>
+    function SavePage () {
+        var m = document.getElementById('marker');
+        if (m.innerHTML == '' || m.innerHTML == 'en') {
+            window.open('https://rezto.ge/reservation/2tons', '_blank');
+        } else {
+            window.open('https://rezto.ge/reservation/2tons', '_blank');
+        }
+    }
+
+    function SavePage2 () {
+        var m = document.getElementById('marker');
+        if (m.innerHTML == '') {
+            window.open('https://menu.2tona.ge/qr-menu?fbclid=IwAR1MlHJKGAyZvwW8NZm5JtqGxEpOndBKZ2Pno43pCiOX9x24IWIrKY_FV9s', '_blank');
+        } else if (m.innerHTML == 'en') {
+            window.open('https://menu.2tona.ge/qr-menu?fbclid=IwAR1MlHJKGAyZvwW8NZm5JtqGxEpOndBKZ2Pno43pCiOX9x24IWIrKY_FV9s&lang=2', '_blank');
+        } else {
+            window.open('https://menu.2tona.ge/qr-menu?fbclid=IwAR1MlHJKGAyZvwW8NZm5JtqGxEpOndBKZ2Pno43pCiOX9x24IWIrKY_FV9s', '_blank');
+        }
+    }
+</script>
+</body>
+</html>
